@@ -4,6 +4,37 @@
    Newest post first. date = ISO yyyy-mm-dd. */
 window.BLOG = [
 {
+ slug: "condo-listing-photography-downtown-st-petersburg",
+ title: "Condo Listing Photography in Downtown St. Petersburg",
+ h1: "How to Photograph Downtown St. Petersburg Condo Listings",
+ description: "Plan condo listing media in downtown St. Petersburg: building access, window views, small rooms, amenities and video that sells the layout.",
+ market: "St. Petersburg",
+ date: "2026-12-01",
+ readMins: 4,
+ excerpt: "A downtown St. Petersburg condo sells a view, a building and a walkable address as much as a floor plan. This guide covers how to plan the shoot so your media carries all of it.",
+ body: [
+  "<p>A condo in downtown St. Petersburg is a different product from a single-family home. The buyer is weighing a view, a building, a location and a layout, and often doing it from another city. Your photos and video have to answer all four questions. Here is how to plan the shoot so they do.</p>",
+  "<h2>Sort Out Building Logistics Before You Book</h2>",
+  "<p>Most mid-rise and high-rise buildings control access, and the rules are rarely obvious from the listing side. Call the management office before you choose a date and ask a few direct questions. Are photographers or videographers allowed in common areas? Does the building require a certificate of insurance from the media company? Can the service elevator be reserved, and are there hours when it is off limits? Where should a crew park and load in?</p>",
+  "<p>Pass the answers to your media company along with the unit number, gate codes and fob instructions. A crew that spends twenty minutes stuck in a lobby is losing the best light of the day. Ask the company whether it can supply insurance documents and how much notice it needs to do so.</p>",
+  "<h2>Shoot the View Honestly and at the Right Hour</h2>",
+  "<p>The view is usually the headline, and windows are the hardest technical problem in a condo. A bright sky outside and a dim room inside will fool a basic camera setup. Ask your photographer how they balance the two, so the view stays visible without turning the interior dark and flat.</p>",
+  "<p>Be careful with edits that change what is outside the glass. Swapping in a dramatic sky or removing a neighboring tower sets up a letdown at the showing. <strong>A buyer who feels misled by the photos starts the tour skeptical.</strong> Tell the photographer which way the unit faces, since an east-facing unit and a west-facing unit want different times of day. Direct sun pouring through the glass is rarely the goal.</p>",
+  "<p>Before the shoot, have the seller clean the windows and balcony doors on both sides. Smudges, streaks and dusty screens show up clearly in a view-heavy image. Clear the balcony of clutter and make sure any furniture out there looks intentional.</p>",
+  "<h2>Make Smaller Rooms Read as Livable</h2>",
+  "<p>Condo rooms are tighter, and the temptation is to go as wide as possible. Too wide a lens stretches corners and makes a bedroom look like a hallway. Ask for natural proportions and a few angles per room that show how spaces connect, such as kitchen to living area to balcony.</p>",
+  "<p>Declutter harder than you would for a larger home. Clear counters, tuck away cords and remotes, and thin out the bathroom. If the unit is vacant or sparsely furnished, a few correctly scaled pieces help buyers judge the space better than an empty box does. Ask your media company whether it offers virtual staging, and make sure any staged image is disclosed as staged.</p>",
+  "<h2>Show the Building and the Neighborhood, Not Just the Unit</h2>",
+  "<p>Condo buyers compare buildings as much as units. Plan a short shot list for the lobby, pool deck, fitness room, gathering spaces, parking entry and the building exterior. Get management's approval first and schedule the shoot when amenities are quiet, both for cleaner images and out of respect for residents' privacy.</p>",
+  "<p>A twilight exterior of the building is worth considering, particularly for a tower with distinctive lighting or a prominent downtown position. For the neighborhood, use only what you can verify. If a park, restaurant row or waterfront path is a real walk from the front door, a few images or a short video sequence can make the location tangible. Confirm distances yourself rather than guessing.</p>",
+  "<h2>Let Video and Floor Plans Carry the Layout</h2>",
+  "<p>Compact layouts are well suited to video. A smooth walkthrough from the entry to the balcony gives an out-of-town buyer a real sense of flow in a minute or two. Pair it with a floor plan so buyers can see how the rooms fit together and where the windows sit. A short vertical edit built for social platforms is a useful extra if you plan to promote the listing there.</p>",
+  "<p>When you request a quote, ask what is included and what is an add-on. Photos, video, floor plans, twilight shots and amenity coverage are often priced separately, and the ranges can vary with the size of the unit and the building's access rules.</p>",
+  "<h2>Send the Seller a Short Pre-Shoot Note</h2>",
+  "<p>A brief message the day before saves time on shoot day. Ask the seller to clear counters and surfaces, open blinds and curtains, turn on all lights, put away personal photos and toiletries, and remove cars from visible parking spots if the unit overlooks a lot. Remind them that the building may need to know a crew is coming. With the logistics settled and the unit ready, the photographer can spend the time on the work that sells the condo.</p>"
+ ]
+},
+{
  slug: "photo-day-prep-checklist-tampa",
  title: "Photo Day Prep Checklist for Tampa Listings",
  h1: "The Photo Day Prep Checklist for Tampa Listings",
