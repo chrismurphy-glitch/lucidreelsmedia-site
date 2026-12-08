@@ -1,0 +1,22 @@
++ git checkout -- . ':!js/blog-data.js'
+++ cat .post-slug
++ SLUG=photographing-downtown-condo-listings-st-petersburg
+++ cat .post-title
++ TITLE='Photographing Downtown St. Petersburg Condo Listings'
++ git config user.name 'Lucid Reels Bot'
++ git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
++ git checkout -b post/photographing-downtown-condo-listings-st-petersburg
+Switched to a new branch 'post/photographing-downtown-condo-listings-st-petersburg'
++ git add js/blog-data.js
++ git commit -m 'Draft: Photographing Downtown St. Petersburg Condo Listings'
+[post/photographing-downtown-condo-listings-st-petersburg c2d9662] Draft: Photographing Downtown St. Petersburg Condo Listings
+ 1 file changed, 34 insertions(+)
++ git push -u origin post/photographing-downtown-condo-listings-st-petersburg
+To https://github.com/chrismurphy-glitch/lucidreelsmedia-site
+ ! [rejected]        post/photographing-downtown-condo-listings-st-petersburg -> post/photographing-downtown-condo-listings-st-petersburg (fetch first)
+error: failed to push some refs to 'https://github.com/chrismurphy-glitch/lucidreelsmedia-site'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
