@@ -4,6 +4,35 @@
    Newest post first. date = ISO yyyy-mm-dd. */
 window.BLOG = [
 {
+ slug: "photographing-downtown-condo-listings-st-petersburg",
+ title: "Photographing Downtown St. Petersburg Condo Listings",
+ h1: "How to Photograph Downtown St. Petersburg Condo Listings",
+ description: "How to prepare high-rise and downtown condo listings in St. Petersburg for photo and video: building access, window views, twilight timing and amenities.",
+ market: "St. Petersburg",
+ date: "2026-12-15",
+ readMins: 4,
+ excerpt: "Downtown condo shoots depend on things a single-family listing never deals with: building rules, shared spaces and a view that has to compete with the interior. This guide covers what a listing agent should sort out before the media team arrives.",
+ body: [
+  "<p>A condo in downtown St. Petersburg is sold on a package: the unit, the view, the building and the walkable neighborhood around it. A single-family home mostly succeeds or fails on the property itself. A condo shoot has more moving parts, and most of the problems that cost agents time are logistical rather than creative. Sorting them out before shoot day makes the media better and keeps the appointment from falling apart at the front desk.</p>",
+  "<h2>Get building access sorted first</h2>",
+  "<p>Most mid-rise and high-rise buildings have rules about outside vendors. Before you book, call the management office or check the association documents for <strong>vendor entry requirements, certificate of insurance requests, elevator reservations and permitted hours</strong>. Some buildings want a vendor listed in advance. Others require a freight elevator for equipment. Ask your media company whether they can provide proof of insurance and what name to put on the access list.</p>",
+  "<p>Also confirm parking and loading. Downtown garages and street parking can add delays when a crew is carrying lights, tripods and stabilizers. Give the team a gate code, a contact number for the day and the exact unit and floor. If the unit is tenant-occupied or the seller lives out of town, confirm who will be there to let the crew in and who has the fob for amenity areas.</p>",
+  "<p>If you want exterior footage of the building itself, ask management about it separately. Rules for aerial work and for filming the common property are often different from rules for the unit interior, and the association may need to approve each one.</p>",
+  "<h2>Balance the view with the room</h2>",
+  "<p>The view is usually the strongest selling point, and it is also the hardest thing to photograph. A bright sky and water outside a window can make a camera expose for the outdoors, leaving the room dark, or expose for the room and wash the view out to white. A skilled photographer handles this with blended exposures or controlled lighting, so both the interior and the skyline look the way they do to a person standing there.</p>",
+  "<p>Your job is to make that possible. Open all blinds and drapes fully, and check that the shades are not hanging partly down. Clean the glass inside and, if you can arrange it, outside. Haze, salt residue and smudges on high windows show up clearly in a wide shot of a view. If the window cleaning schedule for the building is posted, consider scheduling the shoot after it.</p>",
+  "<h2>Balconies, glass and reflections</h2>",
+  "<p>Balconies are living space in a Florida condo, and buyers want to picture themselves sitting on one. Clear off anything that is stored out there: bikes, boxes, cleaning supplies. Leave a small table and two chairs if the space allows, and remove cushions that are faded or damaged. Sliding glass doors and floor-to-ceiling windows reflect the photographer, the lights and any clutter behind them, so expect the crew to shoot at angles that avoid it and to need a minute to adjust.</p>",
+  "<p>Inside, mirrored closet doors, glass dining tables and polished floors create the same problem. Wipe them down before the crew arrives. Fingerprints on glass are harder to remove in editing than they look, and video cannot hide them at all.</p>",
+  "<h2>Show the building, not just the unit</h2>",
+  "<p>Buyers compare buildings as much as units. The pool deck, fitness room, lobby, rooftop space, bike storage and assigned parking all belong in the listing media when they are a real benefit. Request permission in advance and ask the association whether the spaces can be reserved or cleared during the shoot. A pool deck full of residents is a privacy concern, and many associations will not allow filming of people in shared areas.</p>",
+  "<p>Plan a short walking sequence for video: arrival at the entrance, the lobby, the elevator, the hallway and the front door of the unit. That path answers questions buyers ask themselves about noise, security and convenience, and it makes a tour feel like a place instead of a series of rooms.</p>",
+  "<h2>Plan around light and brief your media team</h2>",
+  "<p>The direction a unit faces changes when it looks best. East-facing units are usually brightest in the morning, west-facing units in the afternoon and toward sunset. Ask the seller when the unit has the best natural light, and book around that rather than around your own calendar. If the view is a major feature, <strong>a twilight session</strong> can show the city lights and give the listing a stronger lead image, but it needs the building access arranged for later hours, so ask about that when you book.</p>",
+  "<p>When you brief the media company, give them the floor, the view direction, the amenities you want covered and any building restrictions. Ask how they handle bright windows and whether twilight or video add-ons change the schedule or the price range. A clear plan on both sides keeps the shoot efficient and the finished listing consistent with what the buyer will see at a showing.</p>"
+ ]
+},
+{
  slug: "photo-day-prep-checklist-tampa",
  title: "Photo Day Prep Checklist for Tampa Listings",
  h1: "The Photo Day Prep Checklist for Tampa Listings",
