@@ -4,6 +4,41 @@
    Newest post first. date = ISO yyyy-mm-dd. */
 window.BLOG = [
 {
+ slug: "twilight-photography-for-listings-st-petersburg",
+ title: "Twilight Photography for St. Petersburg Listings",
+ h1: "Twilight Photography for St. Petersburg Listings: When It Works and How to Prep",
+ description: "How to plan twilight photography for St. Petersburg listings: which homes suit it, how to time the shoot, and how to prepare the property.",
+ market: "St. Petersburg",
+ date: "2026-12-21",
+ readMins: 4,
+ excerpt: "Twilight photos can give a St. Petersburg listing its strongest thumbnail, but only when the home, the timing and the prep all line up. This guide covers which properties suit a dusk shoot, how to schedule around Florida weather, and what to ask the seller to do beforehand.",
+ body: [
+  "<h2>What a twilight shoot actually is</h2>",
+  "<p>Twilight photography is shot in the short window just after sunset, when the sky still holds color but has darkened enough that interior and exterior lights show clearly. The result is a warm, glowing home against a deep blue or pink sky. Photographers usually capture several exposures and blend them so the sky, the lit windows and the landscaping all read correctly at once.</p>",
+  "<p>It is a different job from a daytime exterior. The window is narrow, the weather matters more, and the property needs preparation that a midday shoot does not require. Agents who understand that tend to get better results and fewer reschedules.</p>",
+  "<h2>Which St. Petersburg listings benefit most</h2>",
+  "<p>Not every listing needs a dusk image. Spend the effort where it changes how the home presents online.</p>",
+  "<p><strong>Homes with a pool, lanai or outdoor living area.</strong> Lit water, patio lighting and a glowing interior sell the lifestyle in a way a flat afternoon image rarely does.</p>",
+  "<p><strong>Properties with weak daytime exteriors.</strong> A home shaded by mature oaks, or one whose front faces away from the afternoon sun, can look dull at midday. Dusk lighting can fix that.</p>",
+  "<p><strong>New construction and renovated homes.</strong> Architectural lighting, new fixtures and clean lines tend to photograph well in low light.</p>",
+  "<p><strong>Homes with a strong front porch or courtyard.</strong> Many older St. Petersburg neighborhoods have deep porches and street-facing details that look inviting once the lights come on.</p>",
+  "<p>A small starter home with no outdoor space and a plain facade may be better served by putting the budget into more daytime coverage or a walkthrough video.</p>",
+  "<h2>Timing the shoot around Florida weather</h2>",
+  "<p>Sunset time shifts noticeably across the year, so do not assume a fixed start time. Ask your photographer to plan around the actual sunset for the date, with arrival early enough to set up and finish the daytime exteriors first. Many agents book the twilight shoot as the last part of one visit rather than a separate trip.</p>",
+  "<p>Weather is the other variable. Summer afternoon storms can leave a gray, heavy sky, and heavy cloud can flatten the color you are paying for. Scattered clouds often help, since they pick up color at dusk. Before you book, ask how your media company handles weather, including whether a rescheduled twilight session costs extra, and have a backup date in mind with the seller.</p>",
+  "<h2>How to prepare the property for dusk</h2>",
+  "<p>Most disappointing twilight photos trace back to the property, not the camera. Send the seller a short list a day or two ahead:</p>",
+  "<p>Replace burned-out bulbs inside and out, and try to use bulbs of a similar color temperature so the lighting looks consistent. Turn on every interior light, including closets, hallways and lamps. Switch on landscape lighting, porch lights and the pool or spa light if there is one.</p>",
+  "<p>Clear the driveway and street frontage of cars, and put away trash bins, hoses and toys. Skim the pool and keep the water calm, and turn sprinklers off. Tidy and style outdoor furniture, and light a fire feature only if it is safe and photographs well. Open blinds and curtains on the rooms you want visible from outside, since glowing windows are much of the appeal.</p>",
+  "<h2>Coordinate the logistics with your seller</h2>",
+  "<p>A twilight session runs later than a standard shoot, so confirm the seller is comfortable with access into the evening. Ask whether they would prefer to be out of the house during the shoot, and make sure pets are handled. If the property is occupied, agree on a plan for lights, since someone turning lights off mid-shoot will cost time in a short window.</p>",
+  "<p>Ask your media company how twilight is offered. It may be a standalone add-on, part of a package, or limited to a set number of images. Because pricing and scheduling vary, ask for the range and what is included rather than assuming. If you want twilight drone images or video, also ask whether the pilot is qualified and equipped for night operations, since those flights carry extra requirements.</p>",
+  "<h2>Using the images well</h2>",
+  "<p>The twilight image often works best as the lead photo in your marketing, on social posts, in email announcements and on print pieces, because it stands out beside daytime thumbnails. In the MLS gallery, many agents place it first or near the front, then follow with the standard daytime sequence.</p>",
+  "<p>Keep the edit honest. A sky that has been enhanced is normal, but the house, landscaping and surroundings should look the way a buyer will find them. If a buyer arrives for a showing and the home looks nothing like the dusk image, the photo has cost you credibility rather than earned it.</p>"
+ ]
+},
+{
  slug: "photo-day-prep-checklist-tampa",
  title: "Photo Day Prep Checklist for Tampa Listings",
  h1: "The Photo Day Prep Checklist for Tampa Listings",
